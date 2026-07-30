@@ -12,6 +12,7 @@ Project developed during Girls Who Code Summer Pathways Program - Intro to Data 
 -Supported an argument by presenting data findings.
 
 This aligns with the following CSTA Standards:
+
 3B-DA-05: Use data analysis tools and techniques to identify patterns in data representing complex systems.
 
 3B-AP-16: Demonstrate code reuse by creating programming solutions using libraries and APIs.
