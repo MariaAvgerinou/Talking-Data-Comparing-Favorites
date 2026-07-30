@@ -2,9 +2,13 @@
 Project developed during Girls Who Code Summer Pathways Program - Intro to Data Science Course
 
 -Identified the impact of 2-3 data science careers on the data science pipeline.
+
 -Read, described and filtered data using libraries.
+
 -Created a simple data visualization.
+
 -Compared and contrasted the uses of data types and structures.
+
 -Supported an argument by presenting data findings.
 
 This aligns with the following CSTA Standards:
